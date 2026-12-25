@@ -31,5 +31,20 @@ public class User extends Base {
 
     private Set<Role> roles = new HashSet<>();
 
+    public String getEmailAddress() {
+        return emailAddress;
+    }
+
+    public String getPassword() {
+        return password;
+    }
+
+    public String getStatus() {
+        return status;
+    }
+
+    public Set<Role> getRoles() {
+        return roles;
+    }
 
 }

@@ -8,6 +8,7 @@ import jakarta.persistence.*;
 @Entity
 @Table(name = "roles")
 public class Role extends Base {
+//    @V3xora
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
@@ -24,5 +25,7 @@ public class Role extends Base {
         this.name = name;
     }
 
-    // Getters and setters
+    public RoleName getName() {
+        return name;
+    }
 }
